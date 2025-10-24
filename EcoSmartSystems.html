@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EcoSmart Systems — Smart Energy Management</title>
+  <meta name="description" content="EcoSmart Systems — affordable AI+IoT energy management for homes and SMEs in the Philippines." />
+  <style>
+    :root{
+      --accent:#0b8457;
+      --muted:#6b7280;
+      --bg:#f7faf8;
+      --card:#ffffff;
+      --maxw:1100px;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#111;line-height:1.5}
+    header{background:linear-gradient(90deg, #eef7f1, #ffffff);border-bottom:1px solid #e6eef0}
+    .container{max-width:var(--maxw);margin:0 auto;padding:28px}
+    nav{display:flex;justify-content:space-between;align-items:center;gap:24px}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--accent);font-size:20px}
+    .logo img{height:40px;width:auto}
+    .cta{background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none}
+    .hero{display:grid;grid-template-columns:1fr;gap:20px;align-items:center;padding:28px 0}
+    .hero-grid{display:flex;flex-direction:column;gap:18px}
+    h1{font-size:28px;margin:0}
+    p.lead{color:var(--muted);margin:0}
+    .btn-row{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{padding:10px 14px;border-radius:8px;text-decoration:none;border:1px solid #e6eef0;background:#fff;color:var(--accent)}
+    .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:18px}
+    .card{background:var(--card);padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(11,132,87,0.06);border:1px solid #eef3f2}
+    .section{padding:36px 0;border-top:1px solid #e9f2ef}
+    h2{font-size:20px;margin:0 0 8px 0}
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:8px 10px;border-bottom:1px solid #f0f3f2;text-align:left}
+    th{background:#f2faf6;color:#0b8457}
+    .muted{color:var(--muted);font-size:14px}
+    footer{padding:28px 0;color:var(--muted);border-top:1px solid #e6eff0;margin-top:30px}
+    .contact-form{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .full{grid-column:1 / -1}
+    input,textarea,select{padding:10px;border-radius:8px;border:1px solid #e6eef0;width:100%;font-size:14px}
+    button[type="submit"]{background:var(--accent);color:#fff;border:none;padding:10px 12px;border-radius:8px}
+    @media (max-width:700px){.contact-form{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">
+          <img src="https://uploads.onecompiler.io/442kgvm69/442kgupdm/Logo.png" alt="EcoSmart Systems Logo">
+          EcoSmart Systems
+        </div>
+        <div style="display:flex;gap:12px;align-items:center">
+          <a class="small" href="#market">Market</a>
+          <a class="small" href="#financials">Financials</a>
+          <a class="small" href="#competitors">Competitors</a>
+          <a class="cta" href="#contact">Contact</a>
+        </div>
+      </nav>
+      <div class="hero">
+        <div class="hero-grid">
+          <h1>AI-powered IoT energy management that reduces waste and saves money</h1>
+          <p class="lead">Affordable, locally-tailored smart energy systems for Filipino households, schools and small businesses.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="section">
+      <h1>About EcoSmart Systems</h1>
+      <p class="muted">EcoSmart Systems delivers an AI-driven IoT energy management platform that monitors, predicts and automates energy usage to reduce wastage and electricity costs for homes and small commercial buildings.</p>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact & Get a Quote</h2>
+      <div class="card">
+        <p class="muted">
+          Interested in a pilot or a custom quote? Fill out the form below or email us directly at 
+          <a href="mailto:Keithwarren.gacer@unc.edu.ph">Keithwarren.gacer@unc.edu.ph</a>.
+        </p>
+
+        <form class="contact-form" onsubmit="handleForm(event)">
+          <input name="name" placeholder="Full name" required />
+          <input name="email" type="email" placeholder="Email address" required />
+          <textarea name="message" rows="4" class="full" placeholder="Tell us about your site or request..."></textarea>
+          <div class="full" style="display:flex;gap:10px;justify-content:flex-end">
+            <button type="submit">Send Inquiry</button>
+            <a class="btn" href="mailto:Keithwarren.gacer@unc.edu.ph">Email Us</a>
+          </div>
+        </form>
+
+        <p id="formStatus" class="small muted" style="margin-top:8px"></p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container" style="display:flex;flex-direction:column;gap:8px">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+          <div><strong>EcoSmart Systems</strong> — Smart Energy Management (CleanTech)</div>
+          <div class="small">© EcoSmart Systems — Your local green partner</div>
+        </div>
+        <div class="small muted">
+          Address: Manila, Philippines • 
+          Email: <a href="mailto:Keithwarren.gacer@unc.edu.ph">Keithwarren.gacer@unc.edu.ph</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    function handleForm(e){
+      e.preventDefault();
+      const f = e.target;
+      const name = f.name.value || 'Friend';
+      const subject = encodeURIComponent('EcoSmart Inquiry from ' + name);
+      const body = encodeURIComponent(
+        'Name: ' + f.name.value + '\\n' +
+        'Email: ' + f.email.value + '\\n' +
+        f.message.value
+      );
+      const mailto = 'mailto:Keithwarren.gacer@unc.edu.ph?subject=' + subject + '&body=' + body;
+      document.getElementById('formStatus').textContent = 'Preparing email client...';
+      window.location.href = mailto;
+    }
+  </script>
+</body>
+</html>
